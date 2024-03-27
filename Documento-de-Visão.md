@@ -14,11 +14,17 @@ Nosso serviço oferece uma solução abrangente para institutos de ensino,propor
 controle de acesso eficiente e redução de risco associado ao uso inadequado de chaves.
 
 ## 2.2 Instrução do problema
-TEXTO
+
 |O problema seria|Dificuldade de Controlar a entrega/posse das chaves|
 |----------------|---------------------------------------------------|
 |**O que afeta**|afeta servidor e alunos|
-|**Cujo impacto**|impacto na limpeza dos laboratorios e nas aulos|
-|**E uma boa solução seria**|Aplicação web para o cadrasto das chaves entrega e posse das chaves|
+|**Cujo impacto**|impacto na limpeza dos laboratorios e nas salas de aulas|
+|**E uma boa solução seria**|Aplicação web para o cadastro das chaves entrega e posse das chaves|
 
 #2.3 Instrução de posição do produto
+|para|     o corpo docente e responsáveis  |
+|----|-------------------------------------|
+| que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
+|o(a)|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
+|de ferente|método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
+|nosso produto|é um alternativa gratuita e funcional para o problema existente|
