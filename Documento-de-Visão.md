@@ -10,8 +10,8 @@ O software, a ser implementado, deve monitorar a localização da chaves do inst
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+Nosso serviço oferece uma solução abrangente para institutos de ensino,proporcionado segurança primorando,
+controle de acesso eficiente e redução de risco associado ao uso inadequado de chaves.
 
 ## 2.2 Instrução do problema
 TEXTO
