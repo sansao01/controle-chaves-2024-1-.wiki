@@ -1,0 +1,20 @@
+# 1 Introdução
+## 1.1 Finalidade
+Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
+
+## 1.2 Escopo
+Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
+# 2. Visão dos Casos de Uso
+
+
+![aula 01 drawio](https://github.com/sansao01/controle-chaves-2024-1-/assets/163914363/bf76cdad-1345-4bfe-90a7-d0ddbfc0f415)
+## 2.1 Atores de Casos de Uso
+|Ator|Descrição|
+|-----|--------|
+|Usuário|É o perfil comum de acesso ao sistema:aluno e tercerizados.|
+|Servidor|Docentes e Técnico Adiministrativos.
+|Vigilante|Perfil responsável por gerenciar posse das chaves.|
+## 2.2 Descrições de Casos de Uso
+
+
+
