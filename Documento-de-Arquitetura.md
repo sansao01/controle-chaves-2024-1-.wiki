@@ -22,7 +22,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Consultar posse da chave|Com quem estar a chave|
 |Cadastra posse da chave|Registrar quem pegou a chave|
 |Retira posse da chave |Retira o registro da posse da chave|
-|Trans ferir posse da chave|Passa a posse da chave para outra pessoa|
+|Transferir posse da chave|Passa a posse da chave para outra pessoa|
 |Autorizar posse da chave|Solicitar pedido,e pegar posse da chave|
 |Manter chave|Criar,Manter,Deletar posse da chave|
 
