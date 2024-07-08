@@ -1,3 +1,4 @@
+
 # 1 Introdução
 ## 1.1 Finalidade
 Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
@@ -15,6 +16,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Servidor|Docentes e Técnico Adiministrativos.
 |Vigilante|Perfil responsável por gerenciar posse das chaves.|
 ## 2.2 Descrições de Casos de Uso
-
+|caso de uso|Descrição|
+|-----------|---------|
+|solicitar autorização da posse das chaves|Pedir posse da chave ||
+|Consultar posse da chave|Com quem estar a chave|
+|Cadastra posse da chave|Registrar quem pegou a chave|
+|Retira posse da chave |Retira o registro da posse da chave|
+|Trans ferir posse da chave|Passa a posse da chave para outra pessoa|
+|Autorizar posse da chave|Solicitar pedido,e pegar posse da chave|
+|Manter chave|Criar,Manter,Deletar posse da chave|
 
 
