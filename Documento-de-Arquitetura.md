@@ -25,5 +25,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Transferir posse da chave|Passa a posse da chave para outra pessoa|
 |Autorizar posse da chave|Solicitar pedido,e pegar posse da chave|
 |Manter chave|Criar,Manter,Deletar posse da chave|
+#3.Visão logica
+##3.1 Classes
+![Chaves drawio](https://github.com/user-attachments/assets/25bcb418-1e71-432e-bf3b-78786118df09)
 
+##3.2 Colaboração entre Class
 
