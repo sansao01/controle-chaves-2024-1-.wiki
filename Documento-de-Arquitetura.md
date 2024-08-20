@@ -25,9 +25,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Transferir posse da chave|Passa a posse da chave para outra pessoa|
 |Autorizar posse da chave|Solicitar pedido,e pegar posse da chave|
 |Manter chave|Criar,Manter,Deletar posse da chave|
-#3.Visão logica
-##3.1 Classes
+# 3.Visão logica
+## 3.1 Classes
 ![Chaves drawio](https://github.com/user-attachments/assets/25bcb418-1e71-432e-bf3b-78786118df09)
 
-##3.2 Colaboração entre Class
+# 3.2 Colaboração entre Class
+O objetivo deste tópico é apresentado as principais colaborações entre as class para executar suas funções dentro do sistema
+# 3.2.1 Cartão CRC
+
+![trabalho2](https://github.com/user-attachments/assets/af2296ac-9126-4a67-a68f-bc81ab3331b0)
+
 
