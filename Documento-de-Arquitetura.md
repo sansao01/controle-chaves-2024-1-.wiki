@@ -45,5 +45,9 @@ O objetivo deste tópico é apresentado as principais colaborações entre as cl
 - Verificar se o Usuário tem autorização.
 - Add data  de entrega da chave.
 - Mudar a chave para indisponivel.
-- 
+
+**Responsabilidade**: Devolver()-Retira a posse de uma Chave do um Usúario.
+- Verificar se a chave existe.
+- Cadastra  a data  da devolução da chave.
+- Mudar chave para disponivel
 
