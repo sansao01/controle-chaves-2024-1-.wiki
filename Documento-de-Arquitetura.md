@@ -34,5 +34,16 @@ O objetivo deste tópico é apresentado as principais colaborações entre as cl
 # 3.2.1 Cartão CRC
 
 ![trabalho2](https://github.com/user-attachments/assets/af2296ac-9126-4a67-a68f-bc81ab3331b0)
-
+## 3.2.2 Lógico das Responsabilidades
+**Class**:Posse
+**Responsabilidade**: cadastrar()-Cadastra a posse de uma Chave para um Usúario.
+- Verificar se o usuário(matricula) existe.
+- Criar objeto usuário com a matrícula repassada
+- Verificar se a Chave(codigo) existe.
+- Criar objeto Chave.
+- Verificar se a chave está disponivel.
+- Verificar se o Usuário tem autorização.
+- Add data  de entrega da chave.
+- Mudar a chave para indisponivel.
+- 
 
