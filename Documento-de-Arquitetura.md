@@ -43,11 +43,33 @@ O objetivo deste tópico é apresentado as principais colaborações entre as cl
 - Criar objeto Chave.
 - Verificar se a chave está disponivel.
 - Verificar se o Usuário tem autorização.
+- Validar o Usuário com senha.
 - Add data  de entrega da chave.
 - Mudar a chave para indisponivel.
 
 **Responsabilidade**: Devolver()-Retira a posse de uma Chave do um Usúario.
 - Verificar se a chave existe.
 - Cadastra  a data  da devolução da chave.
-- Mudar chave para disponivel
+- Mudar chave para disponivel.
+**Responsabilidade**: Presquisar()-pesquisar posse da chave.
+- Se uma chave for imformada,Verificar se a cahve existe.
+- Exibir os dados do Usuário que estar com a chave.
+- Caso contrario, se um Usuário for informado, Verificar se a cahve existe
+- Exibir os dados da chave que está de posse do Usuário.
+
+**Responsabilidade**: emAberto()-Listar todas as posse da chave não devolvida .
+- filtra aas posse que não tem data de devolução registradada.
+- Exibir os dados do Usuário que estar com a chave.
+- Retorna  as posse que estão em aberto.
+
+**Responsabilidade**: notificacao()-Gerar notificação para todos os usuários que não devolveu a chave.
+- Exibir uma mensagem para o Usuário, para devolver as chaves.
+- Mostra mensagem de devolução.
+- Add data  de entrega da chave.
+
+**Responsabilidade**: Trasferir()-Trasferir a posse para outro usuário.
+- Mudar a posse para outro usuário.
+- Exibir os dados do Usuário que estar com a chave.
+- Mudar a chave para indisponivel.
+
 
