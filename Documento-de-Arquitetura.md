@@ -69,7 +69,6 @@ O objetivo deste tópico é apresentado as principais colaborações entre as cl
 
 **Responsabilidade**: Trasferir()-Trasferir a posse para outro usuário.
 - Mudar a posse para outro usuário.
-- Exibir os dados do Usuário que estar com a chave.
 - Mudar a chave para indisponivel.
-
+- Add data  de entrega da chave.
 
